@@ -51,7 +51,7 @@ The fix introduced a server-side execution UUID for ownership, while preserving 
 ### Maintained Projects
 
 - **[Sage](https://github.com/ZeroMadLife/sage-agent)** — Personal AI Learning Companion with a modular Harness, Agentic RAG, sandbox boundaries, and layered evaluation.
-- **[Pico](https://github.com/ZeroMadLife/pico-agent)** — local coding Agent Harness for repository tasks, tool execution, session recovery, and run artifacts.
+- **[Boss Watch](https://github.com/ZeroMadLife/boss-watch-agent)** *(private)* — approval-gated BOSS job and conversation watch agent built on Pi Agent, with local facts, browser boundaries, and application tracking.
 - **[dev-skills](https://github.com/ZeroMadLife/dev-skills)** — reusable project skills and conditional session-memory bootstrap for AI coding workflows.
 
 ## Featured Projects
@@ -59,7 +59,7 @@ The fix introduced a server-side execution UUID for ownership, while preserving 
 | Project | Description | Stack |
 | --- | --- | --- |
 | [Sage](https://github.com/ZeroMadLife/sage-agent) | Personal AI learning and practice workbench connecting goals, knowledge, execution, and evidence in a recoverable Agent chain. | Python · FastAPI · LangGraph · PostgreSQL · Vue · MCP |
-| [Pico](https://github.com/ZeroMadLife/pico-agent) | Local coding Agent for repository analysis, constrained tools, persistent sessions, and engineering task recovery. | Python · CLI · Tool Calling |
+| [Boss Watch](https://github.com/ZeroMadLife/boss-watch-agent) *(private)* | Approval-gated BOSS job and conversation watch agent with local evidence, controlled browser capture, and application tracking. | TypeScript · Pi Agent · Browser Controller · SQLite |
 | [dev-skills](https://github.com/ZeroMadLife/dev-skills) | Project-level skills, rules, and memory bootstrap for reliable AI-assisted development. | Python · Markdown · Agent workflows |
 | [Sage Knowledge](https://github.com/ZeroMadLife/Sage-knowledge) | Public knowledge and evidence materials supporting the Sage learning loop. | Markdown · Knowledge workflows |
 
