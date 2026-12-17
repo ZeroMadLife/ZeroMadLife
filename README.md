@@ -3,6 +3,7 @@
 **Agent Harness & AI Application Engineer** · **MSc student in Computer Technology** · Fuzhou University, China
 
 [![Sage](https://img.shields.io/badge/Sage-Agent%20Harness-111827?style=for-the-badge)](https://github.com/ZeroMadLife/sage-agent)
+[![Orca PR](https://img.shields.io/badge/Orca-merged%20PR-0F766E?style=for-the-badge)](https://github.com/stablyai/orca/pull/58158)
 [![DeerFlow PR](https://img.shields.io/badge/DeerFlow-merged%20PR-2563EB?style=for-the-badge)](https://github.com/bytedance/deer-flow/pull/4758)
 [![MIT License](https://img.shields.io/badge/license-MIT-16A34A?style=for-the-badge)](https://github.com/ZeroMadLife/sage-agent/blob/main/LICENSE)
 
@@ -12,18 +13,19 @@
 
 - 2027 MSc student in Computer Technology at **Fuzhou University**.
 - Building **[Sage](https://github.com/ZeroMadLife/sage-agent)**, a local-first Personal AI Learning Companion.
-- Interested in **Agent Harness**, tool governance, MCP/Skills, Agentic RAG, sandboxed execution, and evaluation.
+- Exploring **ADE (Agent Development Environments)** and Agent-native IDE orchestration — alongside **Agent Harness**, tool governance, MCP/Skills, Agentic RAG, sandboxed execution, and evaluation.
 - Also working on Java backend and AI applications with Spring Boot, Spring AI, MySQL, Redis, and microservices.
 - Open to AI Agent, AI infrastructure, and Java backend opportunities.
 
 ## What I Work On
 
-### Agent Runtime and Harness
+### Agent Runtime, Harness, and ADE Orchestration
 
+- Agent-native IDE / **ADE** orchestration: isolated git worktrees, multi-agent dispatch, durable task state, and event-driven automations
 - Immutable context and capability assembly
 - Tool Calling, MCP, and Skill discovery
 - Permission checks, approval gates, and sandbox execution
-- Checkpoint/resume, task state, and durable evidence
+- Checkpoint/resume, recoverable workflows, and durable evidence
 - Evaluation across retrieval, execution, safety, and end-to-end success
 
 ### Retrieval and Knowledge Systems
@@ -41,6 +43,12 @@
 - Practical full-stack delivery with Vue and TypeScript when the product requires it
 
 ## Open Source
+
+### Orca
+
+**[Merged PR #58158](https://github.com/stablyai/orca/pull/58158)** — added visible preparation, cancellation, and retry feedback for workspace file sharing in the mobile companion of [Orca](https://github.com/stablyai/orca) (an Agent-native IDE / ADE for orchestrating coding agent fleets across desktop, mobile, and remote runtimes).
+
+The fix replaced dead-end retry prompts on binary/oversized previews with an explicit share path, added an in-place preparing status row with live cancellation and persistent retryable failure recovery, tightened preview refusal matching so malformed or empty image payloads remain retryable, and covered the state transitions with regression tests.
 
 ### DeerFlow
 
@@ -77,7 +85,7 @@ The fix introduced a server-side execution UUID for ownership, while preserving 
 
 ## Current Direction
 
-I am exploring how to turn Agent capabilities into reliable products rather than isolated demos: a bounded runtime, explicit permissions, recoverable state, evidence-backed knowledge, and evaluation gates that make system behavior explainable.
+I am exploring **ADE (Agent Development Environments)** — Agent-native IDE orchestration across isolated worktrees, multi-agent coordination, and event-driven automation — and how to turn Agent capabilities into reliable products rather than isolated demos: a bounded runtime, explicit permissions, recoverable state, evidence-backed knowledge, and evaluation gates that make system behavior explainable.
 
 ## Links
 
